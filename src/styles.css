@@ -1,0 +1,7 @@
+body { margin:0; font-family:'Poppins', sans-serif; background:#f8f9fa; }
+.light-theme { background:#fff; color:#111; }
+.dark-theme { background:#111; color:#fff; }
+.ant-card { border-radius:12px; box-shadow:0 4px 15px rgba(0,0,0,0.08); transition: transform 0.2s; }
+.ant-card:hover { transform: translateY(-5px); }
+button, .ant-btn { border-radius:8px !important; }
+h1,h2,h3 { margin:0; }
